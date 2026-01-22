@@ -1,4 +1,4 @@
-wheel==0.34.2
+wheel==0.46.2
 black==19.10b0
 mypy==0.770
 grpcio-tools
