@@ -21,7 +21,7 @@ setup(
         "ipython==7.13.0",
     ],
     setup_requires=["pytest-runner"],
-    tests_require=["pytest==5.4.1", "pytest-asyncio"],
+    tests_require=["pytest==9.0.3", "pytest-asyncio"],
     scripts=["bin/hell"],
     dependency_links=["git+https://github.com/huge-success/sanic.git#egg=sanic"],
 )
